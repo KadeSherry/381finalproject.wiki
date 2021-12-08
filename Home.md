@@ -7,6 +7,8 @@ This bot has been created by Kade Sherry,Yue Yang, and Adam Reimer for the CNIT 
 
 * (Ansible) save run: Save run is an ansible skill that will run a show run command, and from save the output of the command to a file named 'Show_Run_[device name].txt', as shown below:
 
+![](https://github.com/KadeSherry/381finalproject/images/ansible1.PNG)
+
 
 * (Genie)
 
