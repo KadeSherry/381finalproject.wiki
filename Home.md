@@ -10,6 +10,10 @@ For the Paramiko skill, I added two commands, each for running the "show ip inte
 
 [[https://github.com/KadeSherry/381finalproject/blob/main/images/Screencap1.png|alt=screencap1img]]
 
+This skill uses the paramiko_kade file's send_command to run the command on either router:
+
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/Paramiko2.png|alt=Paramiko2img]]
+
 
 * (Restconf)
 
