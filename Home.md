@@ -24,6 +24,7 @@ And finally, the code in the 381bot.py file displays the commands in the Webex b
 
 
 * (Restconf)
+For the restconf skill, I added a skill into the robot that allows it to look at CSR1's routing protocols. By typing in "get routing protocols", the robot uses restconf to access CSR1's routing protocol through the url "https://192.168.56.105/restconf/data/ietf-routing:routing-state".
 
 * (Ansible) save run: Save run is an ansible skill that will run a show run command, and from save the output of the command to a file named 'Show_Run_[device name].txt', as shown below:
 
