@@ -14,6 +14,14 @@ This skill uses the paramiko_kade file's send_command to run the command on eith
 
 [[https://github.com/KadeSherry/381finalproject/blob/main/images/Paramiko2.png|alt=Paramiko2img]]
 
+And finally, the code in the 381bot.py file displays the commands in the Webex bot chat, allowing the user to view the results of the command for either router:
+
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/Paramiko3.png|alt=Paramiko3img]]
+
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/Paramiko4.png|alt=Paramiko4img]]
+
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/Paramiko5.png|alt=Paramiko5img]]
+
 
 * (Restconf)
 
