@@ -24,7 +24,7 @@ And finally, the code in the 381bot.py file displays the commands in the Webex b
 
 
 * (Restconf)
-For the restconf skill, I added a skill into the robot that allows it to look at CSR1's routing protocols. By typing in "get routing protocols", the robot uses restconf to access CSR1's routing protocol through the url "https://192.168.56.105/restconf/data/ietf-routing:routing-state".
+For the restconf skill, I added a skill into the robot that allows it to look at CSR1's routing protocols. By typing in "get routing protocols", the robot uses restconf to access CSR1's routing protocol through the url "https://192.168.56.105/restconf/data/ietf-routing:routing-state". It then fetches the routing protocols for CSR1 and prints it out to the user.
 
 * (Ansible) save run: Save run is an ansible skill that will run a show run command, and from save the output of the command to a file named 'Show_Run_[device name].txt', as shown below:
 
@@ -41,3 +41,4 @@ For the restconf skill, I added a skill into the robot that allows it to look at
 * (Genie)
 
 * (Disaster Skill)
+For the Genie disaster monitoring skill, I created a skill that utilizes Genie to monitor CSR2's IP address for the GigabitEthernet2 port by typing in "monitor vpn status". This port is used as the VPN peer and VPN destination, so whenever the IP address is changed, Genie will detect the change and automatically reconfigure CSR2's VPN settings for the new IP address. This skill will keep running until explicitly told to stop monitoring.
