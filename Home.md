@@ -1,6 +1,6 @@
 This bot has been created by Kade Sherry, Yue Yang, and Adam Reimer for the CNIT 381 Final Project. When starting the bot for the first time, one will need to run the command 'ngrok http 5000' in order to get the bots URL that can be pasted into the 381bot.py file. afterwords, the bot can be started by using the command 'python3 381bot.py, from there, the user just needs to enter a chatroom with the bot and begin issuing commands.
 
-[[https://github.com/KadeSherry/381finalproject/blob/main/images/botrun.PNG|alt=botrunimg]]
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/botrun.png|alt=botrunimg]]
 
 The bot has several skills, including those written in Paramiko, Restconf, Ansible, and Genie that allow the user to run different show commands. The commands that are known by the bot are listed below, and can also be viewed by messaging the bot with /help.
 
