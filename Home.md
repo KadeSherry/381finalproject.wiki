@@ -8,6 +8,9 @@ The bot has several skills, including those written in Paramiko, Restconf, Ansib
 * (Paramiko)
 For the Paramiko skill, I added two commands, each for running the "show ip interfaces brief" command on each router and output the results to the Webex bot chat:
 
+[[https://github.com/KadeSherry/381finalproject/blob/main/images/ansible1.PNG|alt=Screencap1]]
+
+
 * (Restconf)
 
 * (Ansible) save run: Save run is an ansible skill that will run a show run command, and from save the output of the command to a file named 'Show_Run_[device name].txt', as shown below:
